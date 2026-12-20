@@ -30,5 +30,5 @@ After creating a repository from this template, replace `streamlit-template` / `
 
 1. `src/streamlit_template/` directory name
 2. `pyproject.toml` (`project.name`, `project.description`)
-3. `src/<your_pkg>/app.py` and `tests/test_app.py`
+3. `src/<your_pkg>/app.py`, `tests/test_app.py`, and `.agents/skills/preview-streamlit-app/SKILL.md`
 4. `README.md`, `AGENTS.md`, `LICENSE`, and `uv.lock` (run `uv sync`)
