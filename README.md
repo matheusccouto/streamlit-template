@@ -1,6 +1,6 @@
 # streamlit-template
 
-Minimal Python 3.15 template for [Streamlit](https://docs.streamlit.io/) apps deployed to Streamlit Community Cloud, powered by `uv`, `ruff`, `ty`, `pytest`, and GitHub Actions.
+Minimal Python 3.14 template for [Streamlit](https://docs.streamlit.io/) apps deployed to Streamlit Community Cloud, powered by `uv`, `ruff`, `ty`, `pytest`, and GitHub Actions.
 
 ## Quickstart
 
